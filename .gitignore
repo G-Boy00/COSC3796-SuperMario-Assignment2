@@ -1,0 +1,18 @@
+# Generated executables and build files
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded screenshots
+server/static/uploads/
+
+# Private configuration
+ngrok-policy.yml
+.env
+*.log
+
+# Do not publish the covert implant
+trojan.py
